@@ -2,3 +2,9 @@ h1{
     color: pink;
     font-weight: bolder;
 }
+.containner{
+    grid-column: auto;
+}
+.containner img{
+    width: 300px;
+}
